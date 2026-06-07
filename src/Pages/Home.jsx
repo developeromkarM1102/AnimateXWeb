@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import Video from '../components/Home/Video'
+import Video from '../components/Home/video'
 import HomeHeroText from '../components/Home/HomeHeroText'
 import HomeBottomText from '../components/Home/HomeBottomText'
 
