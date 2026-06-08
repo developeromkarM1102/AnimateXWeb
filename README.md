@@ -1,16 +1,46 @@
-# React + Vite
+# 🎬 AnimateXWeb
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AnimateXWeb is a modern animation-focused web experience built using React, Tailwind CSS, and GSAP. The project demonstrates advanced web animations, smooth transitions, and interactive user experiences inspired by modern creative websites.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 **Visit Website:** https://animate-x-web.vercel.app/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- Smooth GSAP-powered animations
+- ScrollTrigger-based animations
+- Interactive hover effects
+- Custom page transitions
+- Responsive design
+- Modern UI/UX
+- Performance-optimized animations
+- Mobile-friendly experience
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- React.js
+- Tailwind CSS
+- GSAP (GreenSock Animation Platform)
+- JavaScript (ES6+)
+- Vite
+
+## 📚 What I Learned
+
+Through this project, I gained practical experience in:
+
+- Creating timeline-based animations with GSAP
+- Building reusable React components
+- Managing animation lifecycles in React
+- Responsive web design principles
+- Performance optimization for animated websites
+- Modern UI/UX design patterns
+
+## 🔮 Future Improvements
+
+- 3D interactions with Three.js
+- AI-generated hero video
+- Advanced motion storytelling
+- Dark/Light theme support
